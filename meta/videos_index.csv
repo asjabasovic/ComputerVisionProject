@@ -1,0 +1,8 @@
+video_id,subset,split,path,fps,n_frames,width,height,duration_s,drive_path
+a3_train_1,a3,train,/content/steelds_raw/extracted/a3/train/videos/a3_train_1.mp4,50.0,1260,3840,2160,25.2,
+a3_train_2,a3,train,/content/steelds_raw/extracted/a3/train/videos/a3_train_2.mp4,50.0,1359,3840,2160,27.2,
+a3_train_3,a3,train,/content/steelds_raw/extracted/a3/train/videos/a3_train_3.mp4,50.0,1309,3840,2160,26.2,
+a3_train_4,a3,train,/content/steelds_raw/extracted/a3/train/videos/a3_train_4.mp4,50.0,1398,3840,2160,28.0,
+a3_train_5,a3,train,/content/steelds_raw/extracted/a3/train/videos/a3_train_5.mp4,50.0,1389,3840,2160,27.8,
+a3_val,a3,val,/content/steelds_raw/extracted/a3/val/videos/a3_val.mp4,50.0,1528,3840,2160,30.6,/content/drive/MyDrive/yolo26_counting/data/videos/a3/val/a3_val.mp4
+a3_test,a3,test,/content/steelds_raw/extracted/a3/test/videos/a3_test.mp4,50.0,1599,3840,2160,32.0,/content/drive/MyDrive/yolo26_counting/data/videos/a3/test/a3_test.mp4

@@ -1,0 +1,31 @@
+{
+  "created": "2026-12-20T22:30:39",
+  "zenodo_record": "20271102",
+  "data_source": "zenodo",
+  "subsets": [
+    "a3"
+  ],
+  "labeled_subsets": [
+    "a3"
+  ],
+  "frame_stride": 4,
+  "img_width": 1280,
+  "background_ids": [
+    0
+  ],
+  "seed": 42,
+  "conversion_stats": {
+    "images": 2449,
+    "boxes": 82625,
+    "dropped_background": 0,
+    "dropped_degenerate": 0,
+    "skipped_existing": 0,
+    "empty_label_images": 0
+  },
+  "versions": {
+    "python": "3.13.18",
+    "opencv": "4.14.0",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  }
+}
