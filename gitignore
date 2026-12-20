@@ -1,0 +1,33 @@
+# ---- Data (lives on Google Drive, never in Git) ----
+data/
+workdir/
+*.zip
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+
+# ---- Model weights and training output ----
+*.pt
+*.pth
+*.onnx
+*.engine
+runs/
+wandb/
+
+# ---- Notebooks / Python ----
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep small result files and figures tracked (results/*.csv, results/*.json, figures/*.png)
